@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+sqlite-vec
+pytesseract
+pdfplumber
+python-dotenv
+duckduckgo-search
+langsmith
+sentence-transformers
+Pillow
